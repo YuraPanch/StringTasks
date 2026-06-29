@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StringTasks.Tests/StringTasks.Tests.csproj" />
+  <Project Path="StringTasks/StringTasks.csproj" />
+</Solution>
